@@ -1,0 +1,49 @@
+
+FPL20: Pandas Filtering and Sorting
+
+SAMPLE 1
+
+Input:
+4
+Rahul 80 90
+Aman 70 80
+Ravi 55 90
+Karan 90 85
+
+Output:
+Eligible Students:
+Karan 90 85
+Rahul 80 90
+Aman 70 80
+Total Eligible Students: 3
+
+
+SAMPLE 2
+
+Input:
+3
+Aman 50 80
+Rahul 70 60
+Karan 40 50
+
+Output:
+No Eligible Students
+Total Eligible Students: 0
+
+
+SAMPLE 3
+
+Input:
+4
+Ravi 80 90
+Aman 80 85
+Karan 90 90
+Deepak 80 95
+
+Output:
+Eligible Students:
+Karan 90 90
+Aman 80 85
+Deepak 80 95
+Ravi 80 90
+Total Eligible Students: 4
